@@ -1,0 +1,6 @@
+{
+  "dataset": "MNIST (28x28 grayscale, 0-9)",
+  "epochs": 5,
+  "best_test_accuracy": 0.9913,
+  "final_macro_f1": 0.9912
+}
