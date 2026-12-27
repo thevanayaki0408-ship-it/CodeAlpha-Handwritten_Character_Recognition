@@ -13,15 +13,16 @@ This repository implements a supervised machine learning pipeline to trains a Py
 ## Structure
 ```text
 CodeAlpha-Handwritten_Character_Recognition/
-├── .gitignore
-├── README.md
-├── requirements.txt
+├── data/MNIST/raw/
 ├── outputs/
+│   ├── best_digit_cnn.pt
 │   ├── confusion_matrix.png
 │   ├── metrics_summary.json
 │   └── training_curves.png
-└── src/
-    └── train_character_model.py
+├── src/
+│   └── train_character_model.py
+├── README.md
+└── requirements.txt
 ```
 
 ## Quick Start
